@@ -1,4 +1,4 @@
-Hi Hugo (@Bisaloo), hi Lori (@lshep),
+Hi Hugo (@Bisaloo), Hi Lori (@lshep),
 
 I would like to resume the review of friends.test and ask you to reopen this
 issue. It was closed for inactivity before I answered, and I am sorry for the
