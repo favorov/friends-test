@@ -1,5 +1,9 @@
 # Friends.test version history
 
+## friends.test 0.99.26
+
+- NIH and Break Through Cancer are mentioned as "fnd" in DESCRIPTION. 
+
 ## friends.test 0.99.25
 
 - `friends.test.cogaps.example`: the source now links to the Zenodo record and the CoGAPS reference cites the bioRxiv DOI.
